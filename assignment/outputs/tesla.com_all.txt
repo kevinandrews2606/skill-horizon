@@ -1,0 +1,788 @@
+1.tesla.com
+2fownership.tesla.com
+51-tesla.ay.tesla.com
+[92m11377[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m168.245.0.0/17[0m[94m (Netblock)[0m
+[92m11377[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mSENDGRID - SendGrid, Inc.[0m[94m (RIROrganization)[0m
+[92m117.50.0.0/17[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m117.50.14.178[0m[94m (IPAddress)[0m
+[92m117.50.0.0/17[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m117.50.35.199[0m[94m (IPAddress)[0m
+[92m13.111.0.0/16[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m13.111.14.190[0m[94m (IPAddress)[0m
+[92m13.111.0.0/16[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m13.111.18.27[0m[94m (IPAddress)[0m
+[92m13.111.0.0/16[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m13.111.88.1[0m[94m (IPAddress)[0m
+[92m13.111.0.0/16[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m13.111.88.2[0m[94m (IPAddress)[0m
+[92m16509[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m44.224.0.0/11[0m[94m (Netblock)[0m
+[92m16509[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mAMAZON-02 - Amazon.com, Inc.[0m[94m (RIROrganization)[0m
+[92m168.245.0.0/17[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m168.245.123.10[0m[94m (IPAddress)[0m
+[92m199.120.48.0/22[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.48.30[0m[94m (IPAddress)[0m
+[92m199.120.48.0/22[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.49.154[0m[94m (IPAddress)[0m
+[92m199.120.48.0/22[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.51.30[0m[94m (IPAddress)[0m
+[92m199.120.52.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.52.30[0m[94m (IPAddress)[0m
+[92m199.120.53.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.53.142[0m[94m (IPAddress)[0m
+[92m199.120.53.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.120.53.202[0m[94m (IPAddress)[0m
+[92m199.43.255.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.43.255.18[0m[94m (IPAddress)[0m
+[92m199.66.11.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.66.11.36[0m[94m (IPAddress)[0m
+[92m199.66.9.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m199.66.9.77[0m[94m (IPAddress)[0m
+[92m204.74.99.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m204.74.99.100[0m[94m (IPAddress)[0m
+[92m205.234.0.0/19[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m205.234.27.219[0m[94m (IPAddress)[0m
+[92m209.133.79.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m209.133.79.94[0m[94m (IPAddress)[0m
+[92m22606[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m13.111.0.0/16[0m[94m (Netblock)[0m
+[92m22606[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mEXACT-7[0m[94m (RIROrganization)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.120.48.0/22[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.120.52.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.120.53.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.43.255.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.66.11.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m199.66.9.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m209.133.79.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m66.17.16.0/23[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m8.244.67.0/24[0m[94m (Netblock)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mAS394161 - Tesla Motors, Inc.[0m[94m (RIROrganization)[0m
+[92m394161[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mTESLA - Tesla, Inc.[0m[94m (RIROrganization)[0m
+[92m397222[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m204.74.99.0/24[0m[94m (Netblock)[0m
+[92m397222[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mULTRADNS - NeuStar, Inc.[0m[94m (RIROrganization)[0m
+[92m40913[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m205.234.0.0/19[0m[94m (Netblock)[0m
+[92m40913[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mQTS-SJC1 - Quality Technology Services Santa Clara, LLC[0m[94m (RIROrganization)[0m
+[92m44.224.0.0/11[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m44.231.72.244[0m[94m (IPAddress)[0m
+[92m66.17.16.0/23[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m66.17.16.6[0m[94m (IPAddress)[0m
+[92m8.244.67.0/24[0m[94m (Netblock)[0m [97m-->[0m [95mcontains[0m [97m-->[0m [92m8.244.67.147[0m[94m (IPAddress)[0m
+[92m9808[0m[94m (ASN)[0m [97m-->[0m [95mannounces[0m [97m-->[0m [92m117.50.0.0/17[0m[94m (Netblock)[0m
+[92m9808[0m[94m (ASN)[0m [97m-->[0m [95mmanaged_by[0m [97m-->[0m [92mCMNET-GD Guangdong Mobile Communication Co.Ltd.[0m[94m (RIROrganization)[0m
+[92madvent-gfbb.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92madvent-gfbb.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92madvent-gfbb.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscb.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-automation-billing.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-automation-billing.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-automation-billing.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-chargebackapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-chargebackapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-chargebackapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-ehs.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-ehs.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-financial-stg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-sdlc-apps.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-inventorytxnextapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-inventorytxnextapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-inventorytxnextapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-mfs-supplier.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-mfs-supplier.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-mfs-supplier.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-mfs-supplier-uat.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-mfs-supplier-uat.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-mfs-supplier-uat.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-ops-warp3pl.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-ops-warp3pl.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-ops-warp3pl.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-ownershipsvc.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-ownershipsvc.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-ownershipsvc.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-persona-stg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-persona-stg.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-persona-stg.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-procuretopayapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-procuretopayapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-procuretopayapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-qa-captiveunderwriting.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-qa-captiveunderwriting.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-qa-captiveunderwriting.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-repair-api.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-repair-api.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-repair-api.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-inventorytxnextapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-stg-inventorytxnextapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-inventorytxnextapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-materials.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-stg-materials.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-materials.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-teslarpsapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-stg-teslarpsapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-translationpipeline.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-stg-translationpipeline.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-stg-translationpipeline.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-tabsapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-tabsapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-tabsapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-teslarpsapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-warptmsapiserver-upgrade.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92makamai-apigateway-warptmsapiserver-upgrade.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92makamai-apigateway-warptmsapiserver-upgrade.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mapi-firebolt.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mapigateway-cx-api.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mapigateway-edge.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mapigateway-edge.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mapigateway-stg-warp3pl.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mapigateway-edge.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92massets.engage.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92md1e60lajz6qsud.cloudfront.net[0m[94m (FQDN)[0m
+[92mauth-stage.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mauth-stage.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mauth-stage.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mautodiscover.outlook.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92matod-g2.tm-4.office.com[0m[94m (FQDN)[0m
+[92mautodiscover.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mautodiscover.outlook.com[0m[94m (FQDN)[0m
+[92mbettertime.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mbettertime.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mbolt.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mbolt.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mbolt.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mcdn-design.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mcdn-design.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mcdn-design.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mcheckout-ui-assets.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mcheckout-ui-assets.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mcheckout-ui-assets.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mclick.email.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclick.virt.s7.exacttarget.com[0m[94m (FQDN)[0m
+[92mclsmdcgenp.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m8.244.67.147[0m[94m (IPAddress)[0m
+[92mclsmdcwarpp.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.53.142[0m[94m (IPAddress)[0m
+[92mclswarps.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.49.154[0m[94m (IPAddress)[0m
+[92mcua-chat-ui.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mcua-chat-ui.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mcua-chat-ui.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mcyberbeer.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mcyberbeer.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mcyberbeer.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mdataviz.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mipa.teslazta.net.srip.net[0m[94m (FQDN)[0m
+[92mdex.ops.bn.na.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpudex.ops.bn-usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mdigitalassets-secure.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mdigitalassets-secure.tesla.com.multicdn.cloudinary.com[0m[94m (FQDN)[0m
+[92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m [97m-->[0m [95maaaa_record[0m [97m-->[0m [92m2600:141b:f000:1199::700[0m[94m (IPAddress)[0m
+[92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m [97m-->[0m [95maaaa_record[0m [97m-->[0m [92m2600:141b:f000:119b::700[0m[94m (IPAddress)[0m
+[92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m23.62.220.47[0m[94m (IPAddress)[0m
+[92medgefins.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.43.255.18[0m[94m (IPAddress)[0m
+[92medr-eu.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92medr-eu.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92medr-eu.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mehs.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92meinvoicing.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92memails.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m13.111.18.27[0m[94m (IPAddress)[0m
+[92memails.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mmx_record[0m [97m-->[0m [92mreply.s10.exacttarget.com[0m[94m (FQDN)[0m
+[92memails.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92medns69.ultradns.com[0m[94m (FQDN)[0m
+[92mengage.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92md26t17nbk55wf2.cloudfront.net[0m[94m (FQDN)[0m
+[92menvoy-finplat-stg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92menvoy-partnertasks.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mepuca-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mepuca-prd-c-d59ac96c73767a53.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mexp-zcp-cloud-na-itmfg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexp-zcp-cloud-na-itmfg.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mexternal-eu-pop.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mfeedback.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mteslamotors.vanity3.ca1.qualtrics.com[0m[94m (FQDN)[0m
+[92mfinancial-gw.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.66.9.77[0m[94m (IPAddress)[0m
+[92mfinops-eu.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-eu-pop.edgekey.net[0m[94m (FQDN)[0m
+[92mfinops.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mfleet-api-files-prd.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mfleet-api-files-prd.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mfleet-api-files-prd.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mfleet-api.prd.na.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mepuca-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mfleetview.america.fn.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mfleetview.prd.america.fn.tesla.com[0m[94m (FQDN)[0m
+[92mfleetview.prd.america.fn.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuca-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mforums.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92msite-6030136.onvanilla.net[0m[94m (FQDN)[0m
+[92mfra05-gpgw1.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.51.30[0m[94m (IPAddress)[0m
+[92mgpv.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mgpv.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92mgrid.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mgrid.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mgrid.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mhermes-ap.prd.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuaph-prd-a-960653f31837b4da.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mhnd13-gpgw1.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.52.30[0m[94m (IPAddress)[0m
+[92mhub.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mipa.teslazta.net.srip.net[0m[94m (FQDN)[0m
+[92miad05-gpgw1.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.48.30[0m[94m (IPAddress)[0m
+[92minside.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92minside.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92minside.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92minstallations-ext-api.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mion.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mipa.teslazta.net.srip.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92ma321.srip1.akasrip.net.ad93a312.1.cn.akasripcn.net[0m[94m (FQDN)[0m
+[92mir.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mir.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mir.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mlivestreamapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mlivestreamapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mlivestreamapi.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mlivestream.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mlivestream.tesla.com-v1.edgekey.net[0m[94m (FQDN)[0m
+[92mlivestream.tesla.com-v1.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mlocation-services-prd.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mlogcollector-ext.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mlogcollector-ext.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mmfa.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mmfa.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mmfa.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mmfs-supplier-uat.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mmobile-links.eng.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuca-eng.usw.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mmobile-links.prd.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuca-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mmta2.emails.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m13.111.88.1[0m[94m (IPAddress)[0m
+[92mmta3.emails.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m13.111.88.2[0m[94m (IPAddress)[0m
+[92mmta.email.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m13.111.14.190[0m[94m (IPAddress)[0m
+[92mmyapps.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mmyapps.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mmyapps.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mmytwsapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m205.234.27.219[0m[94m (IPAddress)[0m
+[92mnpuca-eng.usw.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92musw-eng5a-fleet-npuca-prd.teslafleet.akadns.net[0m[94m (FQDN)[0m
+[92mnpuca-prd-a-bd982e564da4d727.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m44.231.72.244[0m[94m (IPAddress)[0m
+[92mnpuca-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuca-prd-a-bd982e564da4d727.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mnpuhe-eng.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuhe-eng-c-ef07d5b3ed829c9b.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mnpute-eng-a-eec88d2e399bfa29.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m54.187.74.102[0m[94m (IPAddress)[0m
+[92mnpute-eng.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpute-eng-a-eec88d2e399bfa29.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mnpute-eng.usw.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92musw-eng5c-fleet-npute-prd.teslafleet.akadns.net[0m[94m (FQDN)[0m
+[92mnpuv-ap.prd.euw1.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuv-prd.euw1.vn.cloud.tesla.com[0m[94m (FQDN)[0m
+[92mnpuv-eng.euw1.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuv-eng-b-6923c38a6375cb9c.elb.eu-west-1.amazonaws.com[0m[94m (FQDN)[0m
+[92mnpuv-eng.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuv-eng-c-4d21ba2dac59975c.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mnpuv-prd.usw2.vn.cloud.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mnpuv-prd-b-8eac09b6fef3ab8f.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mo3.ptr1444.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m149.72.152.236[0m[94m (IPAddress)[0m
+[92mo6.ptr9437.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m168.245.123.10[0m[94m (IPAddress)[0m
+[92mo7.ptr6980.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m149.72.144.42[0m[94m (IPAddress)[0m
+[92monboard.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92minside.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92morigin-api-firebolt.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mces-api-firebolt.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-apigateway-reconstagingsvc-stg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92medgefins.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-assets-contactus.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92morigin-assets-contactus.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92morigin-assets-contactus.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92morigin-auth-gtm.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92moriginauth.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-bolt-forms.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92morigin-bolt-forms.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-courses.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92morigin-courses.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-courses.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.53.202[0m[94m (IPAddress)[0m
+[92morigin-einvoicing.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mwarp-einvoicing.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-finplat-prd.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsmdcfinp.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-livestream.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mk8clsgen.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-location-services-prd.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsmdcvehp.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-ownership-mobile-app-stage.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsvehs.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-partners.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsmdcwarpp.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-profileapi.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsmdcwarpp.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-sspr.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.66.11.36[0m[94m (IPAddress)[0m
+[92morigin-static-assets-profile-settings.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclsmdcgenp.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-warp-stg.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mclswarps.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92morigin-www.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mdigitalhome.tesla.com.akadns.net[0m[94m (FQDN)[0m
+[92mpm-bounces.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mpm.mtasv.net[0m[94m (FQDN)[0m
+[92mpowerhub.energy.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mpowerhub.sn.tesla.services[0m[94m (FQDN)[0m
+[92mpowerhub.energy.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me7882.x.akamaiedge.net[0m[94m (FQDN)[0m
+[92mpowerhub.sn.tesla.services[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mpowerhub.energy.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mptr2.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m117.50.14.178[0m[94m (IPAddress)[0m
+[92mrecycling.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mroadside.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92msc-cppm.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mna-vsc-rad.tesla.com[0m[94m (FQDN)[0m
+[92mschedule.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mschedule.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mschedule.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92msecureguestcn.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m211.147.80.227[0m[94m (IPAddress)[0m
+[92msecureguest.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m209.133.79.94[0m[94m (IPAddress)[0m
+[92msolarbonds.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92msolarbonds.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92msolarbonds.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92msspr.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92msspr.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92msspr.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mstage-traffic-flow-test.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mstage-traffic-flow-test.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mstage-traffic-flow-test.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mstatic-assets-pay.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mstatic-assets-pay.tesla.com-v1.edgekey.net[0m[94m (FQDN)[0m
+[92mstatic-assets-pay.tesla.com-v1.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mstatic-assets-subscription-preferences.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mstatic-assets-subscription-preferences.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mstatic-assets-subscription-preferences.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mstg-uc-twilio-bpm-webhook.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mtcc-gw.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mmx_record[0m [97m-->[0m [92mtesla-com.mail.protection.outlook.com[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma10-67.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma1-12.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma12-64.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma28-65.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma7-66.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92ma9-67.akam.net[0m[94m (FQDN)[0m
+[92mtesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mns_record[0m [97m-->[0m [92medns69.ultradns.com[0m[94m (FQDN)[0m
+[92mtrack.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mtrack.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92mtrack.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92mtradepartnertickets.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mtrt.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92muicrashtracer.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92muicrashtracer.tesla.com.edgekey.net[0m[94m (FQDN)[0m
+[92muicrashtracer.tesla.com.edgekey.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92me1792.dscx.akamaiedge.net[0m[94m (FQDN)[0m
+[92musw-eng5a-fleet-npuca-apac-prd.teslafleet.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m66.17.16.6[0m[94m (IPAddress)[0m
+[92musw-eng5a-fleet-npuca-prd.teslafleet.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92musw-eng5a-fleet-npuca-apac-prd.teslafleet.akadns.net[0m[94m (FQDN)[0m
+[92mwarp-einvoicing.tesla.com.akadns.net[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m199.120.53.202[0m[94m (IPAddress)[0m
+[92mwdm.kronos.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mkronos-wdm-nlb-0558dc9e908f5182.elb.us-west-2.amazonaws.com[0m[94m (FQDN)[0m
+[92mworkforce.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95mcname_record[0m [97m-->[0m [92mexternal-na-pop1.edgekey.net[0m[94m (FQDN)[0m
+[92mxapps.tesla.com[0m[94m (FQDN)[0m [97m-->[0m [95ma_record[0m [97m-->[0m [92m204.74.99.100[0m[94m (IPAddress)[0m
+aaa-dr.tesla.com
+accounts.tesla.com
+acme-sentry-4a.eng.use1.vn.cloud.tesla.com
+acme-sentry-4.eng.use1.vn.cloud.tesla.com
+acs2-poc.voice.tesla.com
+ai-api-stg.tesla.com
+ai-api.tesla.com
+ai-api-uat.tesla.com
+akamai-apigateway-charging-ownership.tesla.com
+akamai-apigateway-einvoicing-stg.tesla.com
+akamai-apigateway-vehicleextinfogw-prdsvc-st.tesla.com
+akamai-apigateway-vehicleextinfogw-stgsvc-st.tesla.com
+akamai-apigateway-vfx.tesla.com
+ams13-gpgw1.tesla.com
+analytics-relay.tesla.com
+apac-cppm.tesla.com
+apac.logs.tesla.com
+apacvpn1.tesla.com
+apacvpn2.tesla.com
+apacvpn.tesla.com
+apf-api.eng.vn.cloud.tesla.com
+apf-api.prd.vn.cloud.tesla.com
+api-account-master.tesla.com
+api-firebolt.tesla.com
+apigateway-energy-fulfillment-cx-bff-prd.tesla.com
+apigateway-message-center-ownership.tesla.com
+api.kronos.tesla.com
+api-toolbox.tesla.com
+appplayer.tesla.com
+app.tesla.com
+assets.extgithub.tesla.com
+assets.github-ap.tesla.com
+assets.github-fw.tesla.com
+assets.github-it.tesla.com
+assets.github.tesla.com
+auth.eng.euw1.vn.cloud.tesla.com
+auth.eng.usw.vn.cloud.tesla.com
+auth-global.tesla.com
+auth-i.tesla.com
+auth-stage.tesla.com
+auth.tesla.com
+autobidder-eng.powerhub.energy.tesla.com
+autobidder.powerhub.energy.tesla.com
+autobidder-preprd.powerhub.energy.tesla.com
+autodiscover.tesla.com
+avatars.extgithub.tesla.com
+avatars.github-ap.tesla.com
+avatars.github-fw.tesla.com
+avatars.github-it.tesla.com
+avatars.github.tesla.com
+awsbtest.tesla.com
+bctpay.tesla.com
+beta-partners.tesla.com
+bettertime-stage.tesla.com
+bettertime.tesla.com
+billing.tesla.com
+bom01-gpgw1.tesla.com
+bottlerocket.tesla.com
+business-bff-ownership.tesla.com
+c382p434p572c.tesla.com
+ca.tesla.com
+charging-guest-ownership.tesla.com
+chat-staging.bottlerocket.tesla.com
+ciscoguest.tesla.com
+citiapiencpoc.tesla.com
+citiapiencpocv2.tesla.com
+citiapiencpocv3.tesla.com
+citiapiencprodv4.tesla.com
+citiapiencprodv5.tesla.com
+citiapiencsandboxv4.tesla.com
+citiapisslpoc.tesla.com
+citiapisslpocv2.tesla.com
+citiapisslpocv3.tesla.com
+citiapisslprodv4.tesla.com
+citiapisslprodv5.tesla.com
+citiapisslsandboxv4.tesla.com
+citibankstatementsha512.tesla.com
+click.emails.tesla.com
+*.cn.tesla.com
+cn.tesla.com
+cnvpn1.tesla.com
+cnvpn.tesla.com
+codeload.extgithub.tesla.com
+codeload.github-ap.tesla.com
+codeload.github-fw.tesla.com
+codeload.github-it.tesla.com
+codeload.github.tesla.com
+consul.bottlerocket.tesla.com
+containers.extgithub.tesla.com
+courses.tesla.com
+cradlepointtest01.tesla.com
+cryptopay2.tesla.com
+cryptopay3.tesla.com
+cryptopay4.tesla.com
+cryptopay.tesla.com
+cssp-dev-teleport-proxy.tesla.com
+cua-chat-ui.tesla.com
+cua-test-drive-ui.tesla.com
+cxadmin-apac-stg.tesla.com
+cxadmin-apac.tesla.com
+cxadmin-api-apac-stg.tesla.com
+cxadmin-api-apac.tesla.com
+cx-apac-stg.tesla.com
+cx-apac.tesla.com
+cx-api-apac-stg.tesla.com
+cx-api-apac.tesla.com
+cxengine-apac-stg.tesla.com
+cxengine-apac.tesla.com
+cyberbeer.tesla.com
+dal11-gpgw1.tesla.com
+*.de.tesla.com
+de.tesla.com
+developer.tesla.com
+dev-hermes-qd.tesla.com
+dev.kronosdb.tesla.com
+dev.tesla.com
+dex.ops.bn.na.vn.cloud.tesla.com
+dex.ops.na.vn.cloud.tesla.com
+dex.ops.vs-bnc.na.vn.cloud.tesla.com
+dgf.tesla.com
+dhc.tesla.com
+digitalassets-accounts.tesla.com
+digitalassets-contents.tesla.com
+digitalassets-energy.tesla.com
+digitalassets-learning.tesla.com
+digitalassets-secure.tesla.com
+digitalassets-shop.tesla.com
+digitalassets-stage.tesla.com
+digitalassets.tesla.com
+diner-api-stage.tesla.com
+diner-api.tesla.com
+diner-webapp-stage.tesla.com
+diner-webapp.tesla.com
+discovery.bottlerocket.tesla.com
+discovery-service.bottlerocket.tesla.com
+docker.extgithub.tesla.com
+docker.github-ap.tesla.com
+docker.github-fw.tesla.com
+docker.github-it.tesla.com
+docker.github.tesla.com
+docs.bottlerocket.tesla.com
+doraemon-svc-apac-stg.tesla.com
+doraemon-svc-apac.tesla.com
+e382p434p572c.tesla.com
+edr-eu.tesla.com
+email.tesla.com
+embed-staging.bottlerocket.tesla.com
+employeefeedback.tesla.com
+employee-teslatequila.tesla.com
+energy.bottlerocket.tesla.com
+energydesk.tesla.com
+energylibrary.tesla.com
+energysupport.tesla.com
+energy-technician.bottlerocket.tesla.com
+energy.tesla.com
+*.engagetesla.com
+engage.tesla.com
+engagetesla.com
+eng.euw1.vn.cloud.tesla.com
+epc-support.tesla.com
+epuca-prd.euw1.vn.cloud.tesla.com
+epuca-prd.usw2.vn.cloud.tesla.com
+error-log.tesla.com
+e.tesla.com
+eua-origin.tesla.com
+*.eu.logs.tesla.com
+eu.logs.tesla.com
+eumirror.tesla.com
+europe.fn.tesla.com
+eu.vn.cloud.tesla.com
+events.tesla.com
+example.tesla.com
+exp-zcp-cloud-eu-itmfg-staging.tesla.com
+exp-zcp-cloud-eu-itmfg.tesla.com
+exp-zcp-cloud-na-itmfg-staging.tesla.com
+exp-zcp-cloud-na-itmfg.tesla.com
+extgithub.tesla.com
+factory-berlin.tesla.com
+feedback.tesla.com
+files-ownership.tesla.com
+fleet-api.eng.na.vn.cloud.tesla.com
+fleet-api.prd.eu.vn.cloud.tesla.com
+fleet-api.prd.na.vn.cloud.tesla.com
+fleet-auth.prd.vn.cloud.tesla.com
+fleetview.america.fn.tesla.com
+fleetview.europe.fn.tesla.com
+fleetview.fn.tesla.com
+fleetview.prd.america.fn.tesla.com
+fleetview.prd.america.vn.cloud.tesla.com
+fleetview.prd.eu.fn.tesla.com
+fleetview.prd.europe.fn.tesla.com
+fleetview.prd.europe.vn.cloud.tesla.com
+fleetview.prd.euw1.fn.tesla.com
+fleetview.prd.na.fn.tesla.com
+fleetview.prd.usw2.fn.tesla.com
+foapproval.tesla.com
+forums.tesla.com
+fra05-gpgw1.tesla.com
+genai.tesla.com
+gfb.vdi.tesla.com
+*.gf.tesla.com
+gf.tesla.com
+gigabier.tesla.com
+gist.extgithub.tesla.com
+gist.github-ap.tesla.com
+gist.github-fw.tesla.com
+gist.github-it.tesla.com
+gist.github.tesla.com
+github-ap.tesla.com
+github-fw.tesla.com
+github-it.tesla.com
+githubmirroraus08.tesla.com
+githubmirrorber02.tesla.com
+githubmirror.tesla.com
+github.tesla.com
+gpv.tesla.com
+gridlogic.energy.tesla.com
+gridlogic-eng.energy.tesla.com
+gridlogic-eng.powerhub.energy.tesla.com
+gridlogic.powerhub.energy.tesla.com
+grid.tesla.com
+hermes-stream-api.eng.na.vn.cloud.tesla.com
+hermes-stream-api.prd.eu.vn.cloud.tesla.com
+hnd13-gpgw1.tesla.com
+iad05-gpgw1.tesla.com
+image.emails.tesla.com
+inference.bottlerocket.tesla.com
+inference-eu.bottlerocket.tesla.com
+inference-eu-staging.bottlerocket.tesla.com
+inference-staging.bottlerocket.tesla.com
+integration.kronos.tesla.com
+ion.tesla.com
+ir.bottlerocket.tesla.com
+ir.tesla.com
+kronosdb.tesla.com
+kronos-dev.tesla.com
+kronos.tesla.com
+lax32-gpgw1.tesla.com
+lb-us-smf02-prd-ap2.k8s.tesla.com
+learning-apac-stg.tesla.com
+learning-apac.tesla.com
+lighthouse.tesla.com
+link.qa.tesla.com
+lionpayshare.tesla.com
+lionpaytest.tesla.com
+lionshare.tesla.com
+live-data.america.fn.tesla.com
+live-data.europe.fn.tesla.com
+live-data.fn.tesla.com
+live-data.prd.america.fn.tesla.com
+live-data.prd.eu.fn.tesla.com
+live-data.prd.europe.fn.tesla.com
+live-data.prd.euw1.fn.tesla.com
+live-data.prd.na.fn.tesla.com
+live-data.prd.usw2.fn.tesla.com
+location-services-prd.tesla.com
+location-services-stg.tesla.com
+logcollector-ext.tesla.com
+*.logs.tesla.com
+logs.tesla.com
+logtransit-ext.tesla.com
+manager.courses.tesla.com
+marketing.tesla.com
+maven.extgithub.tesla.com
+maven.github-ap.tesla.com
+maven.github-fw.tesla.com
+maven.github-it.tesla.com
+maven.github.tesla.com
+media.extgithub.tesla.com
+media.github-ap.tesla.com
+media.github-fw.tesla.com
+media.github-it.tesla.com
+media.github.tesla.com
+media-server-api.eng.vn.cloud.tesla.com
+media-server-dev-api.eng.vn.cloud.tesla.com
+media-server-qr-dev.eng.america.vn.cloud.tesla.com
+media-server-qr.eng.america.vn.cloud.tesla.com
+members.tesla.com
+mfa-dev.tesla.com
+mfamobile-dev.tesla.com
+mfa.tesla.com
+mfauser-dev.tesla.com
+mfg.tesla.com
+mirror.tesla.com
+mobile.kronos.tesla.com
+mobile-links-cdn.eng.vn.cloud.tesla.com
+mobile-links-cdn.prd.vn.cloud.tesla.com
+mobile-links.eng.vn.cloud.tesla.com
+mobile-links.prd.vn.cloud.tesla.com
+mobile-ops-links.prd.vn.cloud.tesla.com
+monitoring-eu.tesla.com
+monitoring.tesla.com
+multiplier.tesla.com
+my.tesla.com
+naa-origin.tesla.com
+*.na.logs.tesla.com
+na.logs.tesla.com
+nas-origin.tesla.com
+new-dev.tesla.com
+new.tesla.com
+notebook.github-ap.tesla.com
+notebook.github-fw.tesla.com
+notebook.github-it.tesla.com
+notebooks.extgithub.tesla.com
+notebooks.github-ap.tesla.com
+notebooks.github-fw.tesla.com
+notebooks.github-it.tesla.com
+notebooks.github.tesla.com
+npm.extgithub.tesla.com
+npm.github-ap.tesla.com
+npm.github-fw.tesla.com
+npm.github-it.tesla.com
+npm.github.tesla.com
+npuca-prd.euw1.vn.cloud.tesla.com
+npuca-prd.usw2.vn.cloud.tesla.com
+npuhe-eng.euw1.vn.cloud.tesla.com
+npuhe-eng.usw2.vn.cloud.tesla.com
+npute-eng.usw.vn.cloud.tesla.com
+npute-prd.euw1.vn.cloud.tesla.com
+npuv-eng.usw.vn.cloud.tesla.com
+npuv-prd.usw2.vn.cloud.tesla.com
+nuget.extgithub.tesla.com
+nuget.github-ap.tesla.com
+nuget.github-fw.tesla.com
+nuget.github-it.tesla.com
+nuget.github.tesla.com
+*.nv.tesla.com
+nv.tesla.com
+*.ny.tesla.com
+ny.tesla.com
+obs.tesla.com
+openadrclient.tesla.com
+origin-location-services-prd.tesla.com
+origin-static-assets-pay.tesla.com
+ownerapi-alpha.prd.vn.cloud.tesla.com
+ownerapi-api.eng.euw1.vn.cloud.tesla.com
+ownerapi-api.eng.usw2.vn.cloud.tesla.com
+ownerapi-api.eng.usw.vn.cloud.tesla.com
+owner-api.eng.vn.cloud.tesla.com
+ownership.tesla.com
+pages.extgithub.tesla.com
+pages.github-ap.tesla.com
+pages.github-fw.tesla.com
+pages.github-it.tesla.com
+pages.github.tesla.com
+*.paloalto.tesla.com
+paloalto.tesla.com
+payment-dlocal-prod.tesla.com
+payment-dlocal-stg.tesla.com
+paymentrecon-stage.tesla.com
+paymentrecon.tesla.com
+pay.tesla.com
+payx-citiapi-prod.tesla.com
+pilot-bpay.tesla.com
+*.powerhub.energy.tesla.com
+powerhub.energy.tesla.com
+prod.cloud.tesla.com
+ptr1.tesla.com
+qa.tesla.com
+raultest.tesla.com
+raw.extgithub.tesla.com
+raw.github-ap.tesla.com
+raw.github-fw.tesla.com
+raw.github-it.tesla.com
+raw.github.tesla.com
+reassignment-ui.tesla.com
+recycling.tesla.com
+referral.tesla.com
+render.github-ap.tesla.com
+render.github-fw.tesla.com
+render.github-it.tesla.com
+render.github.tesla.com
+reply.extgithub.tesla.com
+reply.github-ap.tesla.com
+reply.github-fw.tesla.com
+reply.github-it.tesla.com
+reply.github.tesla.com
+resources.tesla.com
+rubygems.extgithub.tesla.com
+rubygems.github-ap.tesla.com
+rubygems.github-fw.tesla.com
+rubygems.github-it.tesla.com
+rubygems.github.tesla.com
+rumipv6.tesla.com
+s3.a.iad06.tcs.tesla.com
+s3.a.smf12.tcs.tesla.com
+s3.a.smf13.tcs.tesla.com
+s3-sidekick-ssl.github.tesla.com
+sales-prd.tesla.com
+sandbox-manager.courses.tesla.com
+sandbox-studio.courses.tesla.com
+sca.tesla.com
+sc-cppm.tesla.com
+search-akamai-apigateway-jinx.tesla.com
+search-akamai-apigateway-logisticsratesapi-13.tesla.com
+search-akamai-apigateway-logisticsratesapi9.tesla.com
+search-akamai-apigateway-logisticsratesapiapp.tesla.com
+search-akamai-apigateway-logisticsratesapi-db.tesla.com
+search-akamai-apigateway-logisticsratesapi-engine.tesla.com
+search-akamai-apigateway-logisticsratesapinl.tesla.com
+search-akamai-apigateway-logisticsratesapi-reset.tesla.com
+search-akamai-apigateway-logisticsratesapi.tesla.com
+search-akamai-apigateway-poland.tesla.com
+search-akamai-apigateway-tomcat.tesla.com
+search-akamai-apigateway-trial.tesla.com
+secureaccess.tesla.com
+secureguestcn.tesla.com
+sentry-api.ops.na.vn.cloud.tesla.com
+sentry.app.tesla.com
+serviceapp.tesla.com
+service.tesla.com
+shop.tesla.com
+signaling-alpha.prd.vn.cloud.tesla.com
+signaling-ap-api.eng.vn.cloud.tesla.com
+signaling-robotics.eng.usw.vn.cloud.tesla.com
+signaling-robotics.eng.vn.cloud.tesla.com
+sin05-gpgw1.tesla.com
+sjc36-gpgw1.tesla.com
+sling.tesla.com
+smarttax.tesla.com
+smt.tesla.com
+solarbonds.tesla.com
+sso-dec.tesla.com
+sso-dev.tesla.com
+sso-sandbox.tesla.com
+sso-sig.tesla.com
+sso.tesla.com
+stage.tesla.com
+staging.bottlerocket.tesla.com
+static-assets-pay.tesla.com
+static-assets-teslaaccount.tesla.com
+static-assets.tesla.com
+static.tesla.com
+sts-broker.bottlerocket.tesla.com
+studio.courses.tesla.com
+studio.sandbox-courses.tesla.com
+syd14-gpgw1.tesla.com
+taffy.bottlerocket.tesla.com
+teslacmgap01.tesla.com
+teslacmgcn01.tesla.com
+teslacmgeu01.tesla.com
+teslacmgna01.tesla.com
+teslacmgus01.tesla.com
+tesla.com
+tesla-inc-docsys-eorg.tesla.com
+teslamezcal.tesla.com
+teslaquila.tesla.com
+teslatequila.tesla.com
+tf-poc.tesla.com
+tokens-staging.bottlerocket.tesla.com
+toolbox-beta.tesla.com
+toolbox.tesla.com
+track.tesla.com
+tradepartnertickets.tesla.com
+tripx-alpha.prd.vn.cloud.tesla.com
+tripx.eng.usw2.vn.cloud.tesla.com
+tripx.eng.usw.vn.cloud.tesla.com
+tripx.prd.euw1.vn.cloud.tesla.com
+tripx.prd.usw2.vn.cloud.tesla.com
+tripx.prd.vn.cloud.tesla.com
+triton-management-stg.tesla.com
+triton-management.tesla.com
+triton-management-uat.tesla.com
+triton-server-stg.tesla.com
+triton-server.tesla.com
+triton-server-uat.tesla.com
+trt.tesla.com
+tss.tesla.com
+turn6.usw2.vn.cloud.tesla.com
+tvs-api-stg.tesla.com
+tvs-api.tesla.com
+tvs-api-uat.tesla.com
+tvs-stg.tesla.com
+tvs.tesla.com
+tvs-uat.tesla.com
+*.tx.tesla.com
+tx.tesla.com
+ug.tesla.com
+uicrashtracer.tesla.com
+uploads.extgithub.tesla.com
+uploads.github-ap.tesla.com
+uploads.github-fw.tesla.com
+uploads.github-it.tesla.com
+uploads.github.tesla.com
+url4211.tesla.com
+vdi.tesla.com
+vehicle-files.eng.euw1.vn.cloud.tesla.com
+vehicle-files.eng.usw2.vn.cloud.tesla.com
+vehicle-files.eng.vn.cloud.tesla.com
+vehicle-files.prd.euw1.vn.cloud.tesla.com
+vehicle-files.prd.usw2.vn.cloud.tesla.com
+vehicle-files.prd.vn.cloud.tesla.com
+veritas-staging.bottlerocket.tesla.com
+view.emails.tesla.com
+view.email.tesla.com
+viewscreen.extgithub.tesla.com
+viewscreen.github-ap.tesla.com
+viewscreen.github-fw.tesla.com
+viewscreen.github-it.tesla.com
+viewscreen.github.tesla.com
+vms.iad06.tcs.tesla.com
+vms.smf13.tcs.tesla.com
+vpn1.tesla.com
+vpn2.tesla.com
+vpn3.tesla.com
+vpn.tesla.com
+vrp-stg.tesla.com
+warpbilling.tesla.com
+wdm.kronos.tesla.com
+wim.kronos.tesla.com
+workforce.tesla.com
+www45.tesla.com
+www.akamai-apigateway-charging-ownership.tesla.com
+www.auth.tesla.com
+www-dev.tesla.com
+www.engage.tesla.com
+www.epc.tesla.com
+www.gridlogic.energy.tesla.com
+www.ir.tesla.com
+www.powerhub.energy.tesla.com
+www.sandbox-studio.courses.tesla.com
+www-stg2.tesla.com
+www.tesla.com
+www.teslaquila.tesla.com
+www.teslatequila.tesla.com
+www-test.tesla.com
+www.toolbox.tesla.com
+www-uat2.tesla.com
+www-uat.tesla.com
+www.ug.tesla.com
+www.uicrashtracer.tesla.com
+www.vpn1.tesla.com
+wwww.tesla.com
+x3-eng.obs.tesla.com
+x3-prod.obs.tesla.com
+xmail.tesla.com
+zpra.tesla.com
