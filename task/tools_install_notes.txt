@@ -1,0 +1,16 @@
+Installed Tools (Task Completed):
+
+1. subfinder
+2. assetfinder
+3. amass
+4. anew
+5. katana
+6. gau
+7. waybackurls
+8. httpx-toolkit
+9. httprobe
+10. dalfox
+11. jsleak (Not installed - repo private, used SecretFinder instead)
+12. fuzzuli
+13. alterx
+
